@@ -1,0 +1,5 @@
+# macOS-specific files
+.DS_Store
+
+# Local Claude Code config (editor/preview settings, not shared)
+.claude/
